@@ -19,3 +19,5 @@ Repository ini berisi journey saya belajar dari nol jadi Data Analyst/Data Scien
 
 ## Hari 1 - Setup
 Berhasil install dan konfigurasi environment data science di Windows native setelah debugging WSL.
+
+Continue
